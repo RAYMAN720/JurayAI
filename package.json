@@ -1,0 +1,19 @@
+{
+  "name": "juray-ia",
+  "version": "4.0.0",
+  "description": "Juray IA student orientation app using Mistral only, with profile updates, checklist, feedback, PDF export and chat history.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check auth.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "npm": "^11.17.0",
+    "pdfkit": "^0.15.2",
+    "start": "^5.1.0"
+  }
+}

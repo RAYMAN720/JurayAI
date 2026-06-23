@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Juray IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-page-card">
+    <a class="brand auth-brand" href="index.html">
+      <span class="brand-mark">J</span>
+      <span>Juray IA</span>
+    </a>
+
+    <section class="auth-card">
+      <h1>Accedi</h1>
+      <p>Continua la tua conversazione con Juray IA.</p>
+
+      <form id="loginForm" class="auth-form">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="nome@email.com" autocomplete="email" required />
+
+        <label for="password">Password</label>
+        <div class="password-line">
+          <input type="password" id="password" placeholder="Password" autocomplete="current-password" required />
+          <button type="button" id="togglePassword">Mostra</button>
+        </div>
+
+        <button class="primary-button full" type="submit">Accedi</button>
+      </form>
+
+      <div id="loginStatus" class="status"></div>
+      <p class="auth-switch">Non hai un account? <a href="signup.html">Registrati</a></p>
+      <p class="demo-note">Demo: juray@gmail.com · 1234</p>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

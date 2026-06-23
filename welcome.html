@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Juray IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="landing-body" data-page="welcome">
+  <main class="landing-shell">
+    <nav class="topbar simple-topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">J</span><span>Juray IA</span></a>
+      <div class="topbar-actions">
+        <a href="chat.html" class="primary-button small">Apri chat</a>
+        <button id="logoutBtn" class="secondary-button small" type="button">Esci</button>
+      </div>
+    </nav>
+
+    <section class="home-panel">
+      <div class="home-welcome">
+        <p class="pill">Area personale</p>
+        <h1>Ciao, <span data-user-name>Utente</span>.</h1>
+        <p>Continua la conversazione con Juray IA e ricevi risposte adattate al tuo profilo studente.</p>
+        <a href="chat.html" class="primary-button">Vai alla chat</a>
+      </div>
+      <div class="chat-preview compact-preview">
+        <div class="preview-header"><span class="preview-dot"></span><strong>Riepilogo</strong></div>
+        <div class="preview-message assistant-preview">
+          <span class="avatar-mini">J</span>
+          <p>Messaggi salvati: <strong id="messageCount">0</strong></p>
+        </div>
+        <div class="preview-message assistant-preview">
+          <span class="avatar-mini">J</span>
+          <p>Profilo usato per personalizzare le risposte: attivo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

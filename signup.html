@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registrazione - Juray IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body signup-body">
+  <main class="auth-page-card wide-auth">
+    <a class="brand auth-brand" href="index.html">
+      <span class="brand-mark">J</span>
+      <span>Juray IA</span>
+    </a>
+
+    <section class="auth-card">
+      <h1>Crea il tuo profilo</h1>
+      <p>I dati del profilo servono a Juray IA per darti risposte più precise.</p>
+
+      <form id="signupForm" class="auth-form profile-grid">
+        <div class="field full-span">
+          <label for="name">Nome completo</label>
+          <input type="text" id="name" placeholder="Nome e cognome" autocomplete="name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="nome@email.com" autocomplete="email" required />
+        </div>
+
+        <div class="field">
+          <label for="age">Età</label>
+          <input type="number" id="age" min="14" max="80" placeholder="Es. 20" />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-line">
+            <input type="password" id="password" placeholder="Minimo 4 caratteri" minlength="4" autocomplete="new-password" required />
+            <button type="button" id="togglePassword">Mostra</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="confirmPassword">Conferma password</label>
+          <div class="password-line">
+            <input type="password" id="confirmPassword" placeholder="Ripeti password" minlength="4" autocomplete="new-password" required />
+            <button type="button" id="toggleConfirmPassword">Mostra</button>
+          </div>
+        </div>
+
+        <div class="section-line full-span">Profilo studente</div>
+
+        <div class="field">
+          <label for="country">Paese di provenienza</label>
+          <input type="text" id="country" value="Camerun" placeholder="Camerun" />
+        </div>
+
+        <div class="field">
+          <label for="city">Città di provenienza</label>
+          <input type="text" id="city" placeholder="Douala, Yaoundé..." />
+        </div>
+
+        <div class="field">
+          <label for="nationality">Nazionalità</label>
+          <input type="text" id="nationality" placeholder="Camerunese" />
+        </div>
+
+        <div class="field">
+          <label for="education_level">Livello di istruzione attuale</label>
+          <select id="education_level">
+            <option value="">Seleziona...</option>
+            <option>Baccalauréat / Diploma superiore</option>
+            <option>Laurea triennale</option>
+            <option>Laurea magistrale</option>
+            <option>Master</option>
+            <option>Altro</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="current_diploma">Titolo ottenuto</label>
+          <input type="text" id="current_diploma" placeholder="Bac scientifique, Licence..." />
+        </div>
+
+        <div class="field">
+          <label for="target_level">Livello desiderato in Italia</label>
+          <select id="target_level">
+            <option value="">Seleziona...</option>
+            <option>Laurea triennale</option>
+            <option>Laurea magistrale</option>
+            <option>Master universitario</option>
+            <option>Dottorato</option>
+            <option>Corso professionale</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="field_interest">Area di studio</label>
+          <input type="text" id="field_interest" placeholder="Informatica, Medicina, Economia..." />
+        </div>
+
+        <div class="field">
+          <label for="preferred_city">Città italiana preferita</label>
+          <input type="text" id="preferred_city" placeholder="Torino, Milano, Roma..." />
+        </div>
+
+        <div class="field">
+          <label for="start_year">Anno di partenza/iscrizione</label>
+          <input type="text" id="start_year" placeholder="2026/2027" />
+        </div>
+
+        <div class="field">
+          <label for="italian_level">Livello di italiano</label>
+          <select id="italian_level">
+            <option value="">Seleziona...</option>
+            <option>Nessuno</option>
+            <option>A1</option>
+            <option>A2</option>
+            <option>B1</option>
+            <option>B2</option>
+            <option>C1 o superiore</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="english_level">Livello di inglese</label>
+          <select id="english_level">
+            <option value="">Seleziona...</option>
+            <option>Nessuno</option>
+            <option>A1</option>
+            <option>A2</option>
+            <option>B1</option>
+            <option>B2</option>
+            <option>C1 o superiore</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="procedure_status">Stato della procedura</label>
+          <select id="procedure_status">
+            <option value="">Seleziona...</option>
+            <option>Sto cercando informazioni</option>
+            <option>Sto scegliendo l’università</option>
+            <option>Sto preparando i documenti</option>
+            <option>Ho già fatto domanda</option>
+            <option>Sto preparando il visto</option>
+            <option>Ho già ottenuto il visto</option>
+          </select>
+        </div>
+
+        <div class="field full-span">
+          <label for="documents_ready">Documenti già disponibili</label>
+          <textarea id="documents_ready" rows="3" placeholder="Passaporto, diploma, pagelle, certificato lingua..."></textarea>
+        </div>
+
+        <div class="field full-span">
+          <label for="profile_notes">Altre informazioni utili</label>
+          <textarea id="profile_notes" rows="3" placeholder="Dubbi, obiettivi, situazione attuale..."></textarea>
+        </div>
+
+        <button class="primary-button full full-span" type="submit">Crea account</button>
+      </form>
+
+      <div id="signupStatus" class="status"></div>
+      <p class="auth-switch">Hai già un account? <a href="login.html">Accedi</a></p>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat - Juray IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="chat-app-body">
+  <div class="chat-app" data-page="chat">
+    <aside class="chat-sidebar">
+      <div class="sidebar-top">
+        <a class="brand sidebar-brand" href="index.html">
+          <span class="brand-mark">J</span>
+          <span>Juray IA</span>
+        </a>
+        <button id="newChatBtn" class="new-chat-button" type="button">+ Nuova chat</button>
+      </div>
+
+      <div class="sidebar-section">
+        <p class="sidebar-title">Conversazioni recenti</p>
+        <div id="chatList" class="chat-list"></div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="user-card">
+          <div class="user-avatar">U</div>
+          <div>
+            <strong data-user-name>Utente</strong>
+            <span data-user-email>email</span>
+          </div>
+        </div>
+        <button id="logoutBtn" class="logout-button" type="button">Esci</button>
+      </div>
+    </aside>
+
+    <main class="chat-main">
+      <header class="mobile-chat-header">
+        <a class="brand" href="index.html"><span class="brand-mark">J</span><span>Juray IA</span></a>
+        <button id="mobileLogoutBtn" class="logout-button" type="button">Esci</button>
+      </header>
+
+      <section class="progress-panel" aria-label="Percorso studente">
+        <div class="progress-summary">
+          <div>
+            <span class="progress-kicker">Il mio percorso</span>
+            <h2 id="progressTitle">Checklist personalizzata</h2>
+            <p id="nextStepText">Caricamento del prossimo passo...</p>
+          </div>
+          <div class="progress-circle" id="progressCircle">0%</div>
+        </div>
+        <div class="progress-actions">
+          <button id="planBtn" class="mini-action" type="button">Genera piano</button>
+          <button id="checkDocsBtn" class="mini-action" type="button">Controlla documenti</button>
+          <button id="checkCoherenceBtn" class="mini-action" type="button">Verifica incongruenze</button>
+          <button id="faqBtn" class="mini-action" type="button">FAQ rapide</button>
+          <button id="profileLogBtn" class="mini-action" type="button">Registro profilo</button>
+          <button id="exportPlanBtn" class="mini-action" type="button">Scarica piano</button>
+          <button id="exportPdfBtn" class="mini-action" type="button">Scarica PDF</button>
+          <select id="languageSelect" class="mini-select" aria-label="Lingua preferita">
+            <option value="Italiano">Italiano</option>
+            <option value="Francese">Francese</option>
+            <option value="Inglese">Inglese</option>
+          </select>
+        </div>
+        <details class="checklist-details">
+          <summary>Vedi checklist e attenzioni</summary>
+          <div id="checklistBox" class="checklist-box"></div>
+          <div id="warningsBox" class="warnings-box"></div>
+        </details>
+      </section>
+
+      <section id="messages" class="messages-area" aria-live="polite"></section>
+
+      <div class="composer-wrapper">
+        <div id="providerBadge" class="model-badge">Mistral API</div>
+        <form id="chatForm" class="composer">
+          <input id="userInput" type="text" placeholder="Scrivi un messaggio a Juray IA..." autocomplete="off" required />
+          <button type="submit" aria-label="Invia messaggio">➤</button>
+        </form>
+        <p id="historyStatus" class="composer-note">Le conversazioni vengono salvate nel tuo account.</p>
+      </div>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
