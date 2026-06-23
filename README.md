@@ -52,3 +52,4 @@ Password: 1234
 ## Note
 
 Il sistema usa le informazioni salvate nel profilo per adattare le risposte. Se l’utente scrive in chat frasi come “ho italiano B2” o “ho completato Universitaly”, Juray IA propone una modifica del profilo ma la salva solo dopo conferma.
+# JurayAI
